@@ -10,7 +10,7 @@ class Owl:
     nest     = "Paris"
     studies  = "M2 AI & Data Science (MIND) @ Sorbonne Université"
     hunts    = ["machine learning", "information retrieval", "data", "music"]
-    hoots_in = ["ukrainian", "english", "french", "russian"]
+    hoots_in = ["ukrainian", "english", "french"]
 ```
 
 <img src="assets/divider.svg" width="100%" alt=""/>
